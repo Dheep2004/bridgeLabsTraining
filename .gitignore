@@ -1,0 +1,4 @@
+# Ignore Java compiled files
+*.class
+.vscode/
+

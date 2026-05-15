@@ -1,0 +1,24 @@
+public class Person {
+    String name;
+    int age;
+
+    Person(String name, int age){
+        this.name = name ;
+        this.age = age;
+    }
+    Person(Person p){
+        this.name = p.name;
+        this.age = p.age;
+    }
+    void display(){
+        System.out.println(name + " " + age);
+    }
+    public static void main(String[] args){
+        Person p1 = new Person("Dheeptha",21);
+        Person p2 = new Person("Ridhima", 20);
+
+        p2.display();
+        p1.display();
+    }
+    
+}
